@@ -1,0 +1,5 @@
+cle.key
+coffre.enc
+__pycache__/
+*.pyc
+.venv/
