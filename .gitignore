@@ -3,3 +3,4 @@ coffre.enc
 __pycache__/
 *.pyc
 .venv/
+auth.json
